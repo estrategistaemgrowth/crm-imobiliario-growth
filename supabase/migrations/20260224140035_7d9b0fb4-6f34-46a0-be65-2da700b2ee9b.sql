@@ -1,0 +1,1 @@
+ALTER TABLE public.meta_campaigns ADD COLUMN IF NOT EXISTS messaging_conversations integer DEFAULT 0;

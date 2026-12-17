@@ -1,0 +1,53 @@
+project_id = "your-project-ref"
+
+[functions.imoview-sync-activities]
+verify_jwt = false
+
+[functions.zapi-admin]
+verify_jwt = false
+
+[functions.zapi-webhook]
+verify_jwt = false
+
+[functions.imoview-sync]
+verify_jwt = false
+
+[functions.ai-property-advisor]
+verify_jwt = false
+
+[functions.ai-lead-analyzer]
+verify_jwt = false
+
+[functions.send-rental-notification]
+verify_jwt = false
+
+[functions.backfill-campaign-tags]
+verify_jwt = false
+
+[functions.imoview-import-leads]
+verify_jwt = false
+
+[functions.imoview-sync-properties]
+verify_jwt = false
+
+[functions.imoview-sync-catchup]
+verify_jwt = false
+
+[functions.meta-sync-catalog]
+verify_jwt = false
+
+[functions.notify-agent-whatsapp]
+verify_jwt = false
+
+[functions.send-push]
+verify_jwt = false
+
+[functions.send-captacao-notification]
+verify_jwt = false
+
+[functions.resolve-lid-phones]
+verify_jwt = false
+
+[functions.imoview-pre-distribute]
+verify_jwt = false
+

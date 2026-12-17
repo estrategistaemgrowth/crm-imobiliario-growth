@@ -1,0 +1,2 @@
+ALTER TABLE public.meta_conversion_log DROP CONSTRAINT meta_conversion_log_lead_id_fkey;
+ALTER TABLE public.meta_conversion_log ADD CONSTRAINT meta_conversion_log_lead_id_fkey FOREIGN KEY (lead_id) REFERENCES public.leads(id) ON DELETE CASCADE;

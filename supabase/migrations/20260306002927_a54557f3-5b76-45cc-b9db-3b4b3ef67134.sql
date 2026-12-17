@@ -1,0 +1,17 @@
+
+CREATE OR REPLACE FUNCTION public.get_task_points(p_task_type text)
+ RETURNS integer
+ LANGUAGE sql
+ IMMUTABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $$
+  SELECT CASE p_task_type
+    WHEN 'FIRST_MESSAGE_SENT'   THEN 10
+    WHEN 'FOLLOWUP_SCHEDULED'   THEN 8
+    WHEN 'OBJECTION_LOGGED'     THEN 15
+    WHEN 'VISIT_SCHEDULED'      THEN 20
+    WHEN 'FOLLOWUP_DONE'        THEN 12
+    WHEN 'PROPOSAL_SENT'        THEN 18
+    ELSE 5
+  END;
+$$;

@@ -1,0 +1,2 @@
+ALTER TABLE public.marketing_cards DROP CONSTRAINT marketing_cards_status_check;
+ALTER TABLE public.marketing_cards ADD CONSTRAINT marketing_cards_status_check CHECK (status = ANY (ARRAY['BRIEFING', 'PRODUCTION', 'APPROVAL', 'SCHEDULED', 'PUBLISHED', 'ARCHIVED', 'INTERNAL_ACTION']));

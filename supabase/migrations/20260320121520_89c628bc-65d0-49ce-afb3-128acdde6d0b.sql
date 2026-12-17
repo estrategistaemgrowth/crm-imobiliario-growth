@@ -1,0 +1,1 @@
+ALTER TABLE public.greatpages_mappings ADD COLUMN transaction_type text DEFAULT NULL;

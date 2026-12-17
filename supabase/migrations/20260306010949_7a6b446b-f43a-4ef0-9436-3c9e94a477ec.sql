@@ -1,0 +1,1 @@
+ALTER TABLE public.leads ADD COLUMN ai_suggested_properties jsonb DEFAULT NULL;

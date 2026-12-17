@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS idx_leads_assigned_to_status ON public.leads (assigned_to, status);
